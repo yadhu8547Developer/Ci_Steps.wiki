@@ -20,7 +20,9 @@ Code Igniter Installation Set Up
 * Set base_url in application->config->cinfig.php and remove index.php from $config['index_page']='index.php';
 * Configure database.php in application->config->database.php with your database credintials
 * Create controller ,Models and views
-> Sample Code for Login
+ Sample Code for Login
+***
+
 1.Controller
 `<?php`
 `if (!defined('BASEPATH'))`
