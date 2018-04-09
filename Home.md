@@ -23,7 +23,7 @@ Code Igniter Installation Set Up
  Sample Code for Login
 ***
 1.Contoller
-i.create controller
+* create controller
 `if (!defined('BASEPATH'))`
     `exit('No direct script access allowed');`
 `class Login extends CI_Controller {`
