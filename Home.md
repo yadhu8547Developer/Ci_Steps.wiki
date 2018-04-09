@@ -1,4 +1,21 @@
 Code Igniter Installation Set Up
 ***
+* Download CI
+* Copy index.html (from application folder into root folder)
+* Edit ht access file with these contents
+`<IfModule mod_rewrite.c>`
 
+`#   For security reasons, Option followsymlinks cannot be overridden.`
+`#   Options +FollowSymLinks`
+    `Options +SymLinksIfOwnerMatch`
+    `RewriteEngine on`
+
+    `# Send request via index.php`
+    `RewriteCond %{REQUEST_FILENAME} !-f`
+    `RewriteCond %{REQUEST_FILENAME} !-d`
+    `RewriteRule ^(.*)$ index.php/ [L]`
+
+`</IfModule>`
+
+* Set base_url in application->config->cinfig.php and remove index.php from $config['index_page']='index.php';
  
